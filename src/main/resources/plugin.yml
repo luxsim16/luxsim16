@@ -1,0 +1,176 @@
+name: NexosSMP.de
+version: '1.0.0-SNAPSHOT'
+main: de.luxsim.nexosSMPDe.NexosSMPDe
+api-version: '1.21'
+author: Luxsim
+softdepend: [Vault, PlaceholderAPI, PlayerPoints]
+commands:
+  broadcast:
+    description: Sendet eine Ankündigung im Chat, Title oder über der Hotbar.
+    usage: /broadcast <chat|title|actionbar> <Nachricht>
+    aliases: [bc]
+    permission: nexossmp.broadcast.use
+  playerstats:
+    description: Öffnet den Spieler-Statistik Browser.
+    usage: /playerstats
+    aliases: [pstats, playerbrowser]
+    permission: nexossmp.playerstats.use
+  auctionhouse:
+    description: Öffnet das Auction House.
+    usage: /ah | /ah sell [price] | /ah search [item] | /ah history
+    aliases: [ah]
+    permission: nexossmp.auctionhouse.use
+  ban:
+    description: Bannt einen Spieler mit Grund und Dauer.
+    usage: /ban <Spieler> <perm|Zeit> <Grund>
+    aliases: [tempban]
+    permission: nexossmp.moderation.ban
+  kick:
+    description: Kickt einen Spieler mit Grund.
+    usage: /kick <Spieler> <Grund>
+    permission: nexossmp.moderation.kick
+  unban:
+    description: Entbannt einen Spieler.
+    usage: /unban <Spieler>
+    aliases: [pardon]
+    permission: nexossmp.moderation.unban
+  banlistgui:
+    description: Öffnet die Banlist GUI.
+    usage: /banlistgui
+    aliases: [blg, banlist]
+    permission: nexossmp.moderation.banlist
+  mute:
+    description: Mutet einen Spieler mit Grund und Zeit.
+    usage: /mute <Spieler> [Grund] [Zeit]
+    aliases: [stumm]
+    permission: nexossmp.moderation.mute
+  unmute:
+    description: Entmutet einen Spieler.
+    usage: /unmute <Spieler>
+    permission: nexossmp.moderation.mute
+  mutehilfe:
+    description: Teamkontakt für gemutete Spieler.
+    usage: /mutehilfe <Nachricht>
+    aliases: [tmute]
+  nreload:
+    description: Lädt config.yml und message.yml neu.
+    usage: /nreload
+    permission: nexossmp.reload
+  feed:
+    description: Füllt deinen Hunger komplett auf.
+    usage: /feed
+    aliases: [essen]
+    permission: nexossmp.utility.feed
+  repair:
+    description: Repariert das Item in deiner Hand.
+    usage: /repair
+    aliases: [reparieren]
+    permission: nexossmp.utility.repair
+  workbench:
+    description: Öffnet eine Werkbank.
+    usage: /workbench
+    aliases: [wb, werkbank, craftingtable]
+    permission: nexossmp.utility.workbench
+  anvil:
+    description: Öffnet einen Amboss.
+    usage: /anvil
+    aliases: [amboss]
+    permission: nexossmp.utility.anvil
+  schmiedetisch:
+    description: Öffnet einen Schmiedetisch.
+    usage: /schmiedetisch
+    aliases: [smithingtable, smith]
+    permission: nexossmp.utility.smithingtable
+  clearchat:
+    description: Leert den globalen Chat.
+    usage: /clearchat
+    aliases: [cc]
+    permission: nexossmp.utility.clearchat
+  slot:
+    description: Öffnet die Slot Maschine.
+    usage: /slot [open|block|chancen]
+    aliases: [casino,slots,winline]
+    permission: nexossmp.casino.use
+  aduty:
+    description: Schaltet den Support-Modus an oder aus.
+    usage: /aduty <on|off>
+    permission: nexossmp.support.aduty
+permissions:
+  nexossmp.broadcast.use:
+    description: Erlaubt das Ausführen von /broadcast.
+    default: op
+  nexossmp.playerstats.use:
+    description: Erlaubt das Öffnen vom PlayerStats GUI.
+    default: true
+  nexossmp.auctionhouse.use:
+    description: Erlaubt das Öffnen vom Auction House.
+    default: true
+  nexossmp.auctionhouse.admin.remove:
+    description: Erlaubt Admin-Entfernung von Auktionen (STRG+Q im AH).
+    default: op
+  nexossmp.auction.platz.10:
+    description: Erlaubt bis zu 10 aktive Auktionen gleichzeitig.
+    default: false
+  nexossmp.moderation.ban:
+    description: Erlaubt das Bannen von Spielern.
+    default: op
+  nexossmp.moderation.kick:
+    description: Erlaubt das Kicken von Spielern.
+    default: op
+  nexossmp.moderation.unban:
+    description: Erlaubt das Entbannen von Spielern.
+    default: op
+  nexossmp.moderation.banlist:
+    description: Erlaubt das Öffnen der Banlist GUI.
+    default: op
+  nexossmp.moderation.ban.notify:
+    description: Erhält Ban-Benachrichtigungen.
+    default: op
+  nexossmp.moderation.ban.ipmatch.notify:
+    description: Erhält Hinweise bei gleichen IPs ohne aktiven Ban.
+    default: op
+  nexossmp.moderation.mute:
+    description: Erlaubt das Muten/Entmuten von Spielern.
+    default: op
+  nexossmp.moderation.muted.receive:
+    description: Erlaubt Nachrichten von gemuteten Spielern zu empfangen.
+    default: op
+  nexossmp.reload:
+    description: Erlaubt das Reloaden von config.yml und message.yml.
+    default: op
+  nexossmp.utility.feed:
+    description: Erlaubt /feed.
+    default: true
+  nexossmp.utility.repair:
+    description: Erlaubt /repair.
+    default: true
+  nexossmp.utility.workbench:
+    description: Erlaubt /workbench.
+    default: true
+  nexossmp.utility.anvil:
+    description: Erlaubt /anvil.
+    default: true
+  nexossmp.utility.smithingtable:
+    description: Erlaubt /schmiedetisch.
+    default: true
+  nexossmp.utility.clearchat:
+    description: Erlaubt /clearchat.
+    default: op
+  nexossmp.casino.use:
+    description: Erlaubt das Öffnen der Slot Maschine.
+    default: true
+  nexossmp.casino.block:
+    description: Erlaubt /slot block für den Casino-Block.
+    default: op
+
+  nexossmp.support.aduty:
+    description: Erlaubt /aduty on|off.
+    default: op
+
+  nexossmp.security.dupe.notify:
+    description: Erhält Dupe-Detector Warnungen.
+    default: op
+
+  nexossmp.security.xray.notify:
+    description: Erhält Xray-Detector Warnungen.
+    default: op
