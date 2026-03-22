@@ -1,0 +1,154 @@
+# ================================
+# NexosSMP.de Nachrichten
+# ================================
+
+global:
+  no-permission: "&c&lDafür hast du keine Berechtigung."
+  feature-disabled: "&c&lDieses Feature ist aktuell deaktiviert."
+  reload-success: "&a&lConfig und message.yml wurden neu geladen."
+  command-cooldown: "&cBitte warte noch &e%seconds%s &cfür /%command% (Cooldown: %minutes%m)."
+  command-disabled: "&cDer Command /%command% ist aktuell deaktiviert."
+
+broadcast:
+  usage: "&b&lVerwendung: &a&l/broadcast <chat|title|actionbar> <Nachricht>"
+  invalid-mode: "&c&lUngültiger Modus. Nutze: chat, title oder actionbar."
+  mode-disabled: "&c&lDieser Broadcast-Modus ist deaktiviert."
+  sent: "&b&lBroadcast als &a&l{mode} &b&lgesendet."
+  chat:
+    main: "&b&lAnkündigung: &a&l{message}"
+    announcer: "&b&lVon: &a&l{announcer}"
+    design:
+      top-line: "&3&l&m---------------------------------------"
+      bottom-line: "&3&l&m---------------------------------------"
+  title:
+    title: "&b&lAnkündigung"
+    subtitle: "&a&l{message}"
+  actionbar:
+    content: "&b&l{message}"
+
+join-quit:
+  join: "&a%player% &7hat den Server betreten."
+  quit: "&c%player% &7hat den Server verlassen."
+
+starter-kit:
+  received: "&aDu hast dein Starter-Kit erhalten."
+  first-join-welcome:
+    - "&8&m----------------------------------------"
+    - "&6&lWillkommen auf NexosSMP.de!"
+    - ""
+    - "&7Hallo &e%player%&7!"
+    - "&7Du bist der &a%playercount%&7. Spieler auf diesem Server!"
+    - ""
+    - "&aWir wünschen dir viel Spaß!"
+    - "&8&m----------------------------------------"
+
+player-browser:
+  opened: "&3&lStats GUI geöffnet."
+  search-chat: "&b&lBitte gib den Spielernamen im Chat ein."
+
+auction-house:
+  opened: "&7Nutze das Menü, um Auktionen zu durchsuchen oder zu verkaufen."
+  help: "&b&lNutze: &a&l/ah &7| &a&l/ah sell [price] &7| &a&l/ah search [item] &7| &a&l/ah history"
+  sell-usage: "&b&lVerwendung: &a&l/ah sell [price]"
+  search-usage: "&b&lVerwendung: &a&l/ah search [item]"
+  no-item-in-hand: "&c&lDu musst ein Item in der Hand halten."
+  invalid-price: "&c&lUngültiger Preis."
+  listed-vault: "&a&lItem erfolgreich für Vault eingestellt."
+  listed-kristals: "&a&lItem erfolgreich für Kristalle eingestellt."
+  sell-failed: "&c&lVerkauf fehlgeschlagen. Prüfe Item in Hand und AH-Slots."
+  buy-success: "&a&lKauf erfolgreich!"
+  buy-failed: "&c&lKauf fehlgeschlagen. Bitte versuche es erneut."
+  buy-failed-not-enough-vault: "&c&lDu hast nicht genug Geld für diesen Kauf."
+  buy-failed-not-enough-kristals: "&c&lDu hast nicht genug Kristalle für diesen Kauf."
+  buy-failed-inventory-full: "&c&lDein Inventar ist voll. Mache Platz und versuche es erneut."
+  buy-failed-own-item: "&c&lDu kannst dein eigenes Item nicht kaufen."
+  buy-failed-listing-unavailable: "&c&lDiese Auktion ist nicht mehr verfügbar."
+  remove-success: "&a&lAuktion entfernt und Item zurückgegeben."
+  remove-failed: "&c&lAuktion konnte nicht entfernt werden."
+  price-updated: "&a&lAuktionspreis wurde geändert."
+  price-update-failed: "&c&lPreis konnte nicht geändert werden."
+  admin-remove-success: "&a&lAdmin-Entfernung erfolgreich."
+  admin-remove-failed: "&c&lAdmin-Entfernung fehlgeschlagen (Spieler evtl. offline)."
+
+moderation:
+  mute:
+    usage: "&b&lVerwendung: &a&l/mute <Spieler> [Grund] [Zeit]"
+    player-not-found: "&c&lSpieler nicht gefunden."
+    default-reason: "Kein Grund angegeben"
+    invalid-duration: "&c&lUngültige Zeit. Beispiele: 30s, 30m, 1h, 1d, 1y"
+    enabled: "&a&l%player% wurde gemutet. &7Grund: &f%reason% &7| Dauer: &f%duration%"
+    disabled: "&a&l%player% wurde entmutet."
+    you-are-muted: "&c&lDu wurdest gemutet. &7Grund: &f%reason% &7| Dauer: &f%duration% &7| Teamkontakt: &b/%help_command%"
+    you-are-unmuted: "&a&lDu bist nicht mehr gemutet."
+    chat-blocked: "&c&lDu bist gemutet und kannst nicht schreiben. &7Grund: &f%reason% &7| Restzeit: &e%remaining% &7| Nutze &b/%help_command% <Nachricht>"
+    command-blocked: "&c&lDieser Command ist während Mute gesperrt. &7Grund: &f%reason% &7| Restzeit: &e%remaining% &7| Nutze &b/%help_command% <Nachricht>"
+    staff-message-only-muted: "&cDieser Command ist nur für gemutete Spieler."
+    auto-muted: "&c&lAutoMute aktiv: Unangemessene Sprache erkannt. &7Mute-Dauer: &e%remaining% &7| Nutze &b/%help_command% <Nachricht>"
+    auto-muted-staff: "&8[&cAutoMute&8] &e%player% &7wurde automatisch gemutet. &7Nachricht: &f%message% &7| Dauer: &e%remaining%"
+    staff-message-usage: "&b&lVerwendung: &a&l/%command% <Nachricht>"
+    staff-message-format: "&8[&cMute-Hilfe&8] &e%player%: &f%message%"
+    staff-message-sent: "&a&lNachricht an das Team gesendet: &f%message%"
+  unmute:
+    usage: "&b&lVerwendung: &a&l/unmute <Spieler>"
+  ban:
+    usage: "&b&lVerwendung: &a&l/ban <Spieler> <perm|Zeit> <Grund>"
+    unban-usage: "&b&lVerwendung: &a&l/unban|/pardon <Spieler>"
+    success: "&a&l%player% wurde gebannt. &7Grund: &f%reason% &7| Dauer: &f%duration%"
+    unbanned: "&a&l%player% wurde entbannt."
+    not-banned: "&c&l%player% ist aktuell nicht gebannt."
+    search-usage: "&b&lVerwendung: &a&l/banlistgui search <Name|Grund|Staff|UUID>"
+    gui-reloaded: "&a&lBanlist GUI wurde neu geladen."
+    screen: "&c&lDU WURDEST GEBANNT!
+
+&7Grund: &f%reason%
+&7Von: &f%actor%
+
+
+&7Verbleibende Zeit: &f%duration%
+&7Entbannung: &b%discord%"
+    notify: "&8[&cBan-Notify&8] &e%player% &7| &f%reason% &7| &e%duration% &7| von &b%actor%"
+    ip-match-notify: "&8[&6IP-Check&8] &e%player% &7ist mit der gleichen IP wie &e%matched_player% &7gejoint."
+  kick:
+    usage: "&b&lVerwendung: &a&l/kick <Spieler> <Grund>"
+    success: "&a&l%player% wurde gekickt. &7Grund: &f%reason%"
+    notify: "&8[&6Kick-Notify&8] &e%player% &7wurde von &b%actor% &7gekickt. &7Grund: &f%reason%"
+
+
+utility:
+  feed-success: "&aDein Hunger wurde aufgefüllt."
+  repair-success: "&aDein Item wurde repariert."
+  repair-invalid-item: "&cHalte ein reparierbares Item in der Hand."
+  repair-already-full: "&eDieses Item ist bereits vollständig repariert."
+  clearchat-success: "&aChat wurde geleert."
+  clearchat-notice: "&7Der Chat wurde von &e%player% &7geleert."
+
+
+casino:
+  usage: "&b&lVerwendung: &a&l/slot [open|block|chancen]"
+  block-given: "&aDu hast einen Slot-Maschine Block erhalten."
+  not-enough: "&cDu hast nicht genug %currency% für den Einsatz von %amount%."
+  win: "&aGewonnen! Auszahlung: &e%amount% %currency% &7(&a%multiplier%x&7)"
+  lose: "&cVerloren! Einsatz: &e%amount% %currency%"
+
+  actionbar-win: "&a&l+ %amount% %currency%!"
+  actionbar-consolation: "&e&lTrostpreis: + %amount% %currency%!"
+  actionbar-lose: "&c&lVerloren! Versuch es erneut.."
+  enter-bet-chat: "&eBitte schreibe deinen Einsatz jetzt in den Chat."
+  invalid-bet: "&cUngültiger Einsatz. Nutze eine Zahl."
+
+
+support:
+  aduty:
+    usage: "&b&lVerwendung: &a&l/aduty <on|off>"
+    enabled: "&a&lSupport-Modus aktiviert."
+    disabled: "&c&lSupport-Modus deaktiviert."
+    already-enabled: "&e&lSupport-Modus ist bereits aktiv."
+    already-disabled: "&e&lSupport-Modus ist bereits aus."
+
+
+security:
+  dupe:
+    detected: "&8[&cDupe-Detector&8] &e%player% &7hat verdächtige overstack Items gehabt. Bereinigt."
+  xray:
+    high-ore-rate: "&8[&cXray-Detector&8] &e%player% &7hat mindestens &c150 Erze &7im Zeitfenster erreicht (&c%count%&7)."
+    fake-ore-mined: "&8[&cXray-Detector&8] &e%player% &7hat eine komplette Fake-Erz-Ader abgebaut. Count: &c%count%"

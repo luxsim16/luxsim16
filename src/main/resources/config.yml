@@ -1,0 +1,337 @@
+# ================================
+# NexosSMP.de Hauptkonfiguration
+# ================================
+
+general:
+  prefix: "&6[&eNexosSMP.de&6] &r"
+
+  permissions:
+    broadcast: "nexossmp.broadcast.use"
+    mute-command: "nexossmp.moderation.mute"
+    ban: "nexossmp.moderation.ban"
+    kick: "nexossmp.moderation.kick"
+    unban: "nexossmp.moderation.unban"
+    banlist: "nexossmp.moderation.banlist"
+    ban-notify: "nexossmp.moderation.ban.notify"
+    ban-ip-match-notify: "nexossmp.moderation.ban.ipmatch.notify"
+    muted-staff-receive: "nexossmp.moderation.muted.receive"
+    reload: "nexossmp.reload"
+    feed: "nexossmp.utility.feed"
+    repair: "nexossmp.utility.repair"
+    workbench: "nexossmp.utility.workbench"
+    anvil: "nexossmp.utility.anvil"
+    smithingtable: "nexossmp.utility.smithingtable"
+    clearchat: "nexossmp.utility.clearchat"
+    aduty: "nexossmp.support.aduty"
+    chat-color: "nexossmp.chat.chatcolor"
+    dupe-notify: "nexossmp.security.dupe.notify"
+    xray-notify: "nexossmp.security.xray.notify"
+
+features:
+  chat:
+    format: "&8%prefix%&7%player% &8» &f%message%"
+    aduty-format: "&8%prefix%&c%player% &8(&cSupport-Mode&8) &f%message%"
+
+  broadcast:
+    enabled: true
+    modes:
+      chat: true
+      title: true
+      actionbar: true
+    sound:
+      enabled: true
+      type: "ENTITY_EXPERIENCE_ORB_PICKUP"
+      volume: 1.0
+      pitch: 1.0
+    title:
+      fade-in: 10
+      stay: 70
+      fade-out: 20
+
+  join-quit:
+    enabled: true
+    join-message: true
+    quit-message: true
+
+  auto-afk:
+    enabled: true
+    timeout-minutes: 30
+
+  starter-kit:
+    enabled: true
+    first-join-only: true
+    items:
+      steak-amount: 32
+    crate-command:
+      enabled: true
+      command: "crate key give %player% common_key"
+
+  player-browser:
+    enabled: true
+
+  auction-house:
+    enabled: true
+
+  mute:
+    enabled: true
+
+    # Gemutete dürfen alles außer diese Commands (ohne /)
+    blocked-commands:
+      - "msg"
+      - "tell"
+      - "w"
+      - "whisper"
+      - "r"
+      - "reply"
+
+    auto-filter:
+      enabled: true
+      duration-days: 7
+      words:
+        - "nigger"
+        - "hs"
+        - "hurensohn"
+        - "huso"
+        - "wichser"
+        - "fick dich"
+        - "fickdich"
+        - "bastard"
+        - "spast"
+        - "opfer"
+        - "missgeburt"
+        - "fotze"
+        - "schlampe"
+        - "mongo"
+        - "hurentochter"
+      whitelist-contains:
+        - "nexossmp.de"
+
+    staff-contact:
+      command: "mutehilfe"
+      op-can-receive: true
+
+  discord:
+    enabled: true
+    link: "https://discord.gg/deinserver"
+
+  ban-screen:
+    lines:
+      - "&c&lDU WURDEST GEBANNT!"
+      - ""
+      - "&7Grund: &f%reason%"
+      - "&7Von: &f%actor%"
+      - ""
+      - ""
+      - "&7Verbleibende Zeit: &f%duration%"
+      - "&7Entbannung: &b%discord%"
+
+  auto-message:
+    enabled: true
+    # Jede Nachricht hat ihr eigenes Intervall in Minuten
+    # Platzhalter: %discord_link%, %next_keyall_formatted%, %next_keyall_seconds%
+    messages:
+      msg1:
+        enabled: true
+        interval-minutes: 1
+        chat-lines:
+          - "&8&m------------------------------"
+          - "&6&lNexosSMP.de &7Danke dass du da bist!"
+          - "&7Join auch unserem Discord: &b%discord_link%"
+          - "&8&m------------------------------"
+        sound:
+          enabled: true
+          type: "ENTITY_EXPERIENCE_ORB_PICKUP"
+          volume: 0.8
+          pitch: 1.0
+        title:
+          enabled: false
+          title: ""
+          subtitle: ""
+          fade-in: 10
+          stay: 40
+          fade-out: 20
+        actionbar:
+          enabled: false
+          content: ""
+
+      msg2:
+        enabled: true
+        interval-minutes: 30
+        chat-lines:
+          - "&7Discord Link: &b%discord_link%"
+        sound:
+          enabled: false
+          type: "ENTITY_EXPERIENCE_ORB_PICKUP"
+          volume: 1.0
+          pitch: 1.0
+        title:
+          enabled: false
+          title: ""
+          subtitle: ""
+          fade-in: 10
+          stay: 40
+          fade-out: 20
+        actionbar:
+          enabled: false
+          content: ""
+
+
+  command-enabled:
+    # true = command nutzbar, false = ingame gesperrt
+    ah: true
+    auctionhouse: true
+    ban: true
+    kick: true
+    tempban: true
+    unban: true
+    pardon: true
+    banlistgui: true
+    banlist: true
+    blg: true
+    mute: true
+    unmute: true
+    mutehilfe: true
+    feed: true
+    essen: true
+    repair: true
+    reparieren: true
+    workbench: true
+    werkbank: true
+    wb: true
+    anvil: true
+    amboss: true
+    schmiedetisch: true
+    smithingtable: true
+    clearchat: true
+    cc: true
+    nreload: true
+    slot: true
+    casino: true
+    slots: true
+    winline: true
+    aduty: true
+
+  command-cooldowns:
+    # 0 = aus, 1 = 1 Minute, 2 = 2 Minuten usw.
+    ah: 0
+    auctionhouse: 0
+    ban: 0
+    kick: 0
+    tempban: 0
+    unban: 0
+    pardon: 0
+    banlistgui: 0
+    banlist: 0
+    blg: 0
+    mute: 0
+    unmute: 0
+    mutehilfe: 0
+    feed: 0
+    essen: 0
+    repair: 0
+    reparieren: 0
+    workbench: 0
+    werkbank: 0
+    wb: 0
+    anvil: 0
+    amboss: 0
+    schmiedetisch: 0
+    smithingtable: 0
+    clearchat: 0
+    cc: 0
+    nreload: 0
+    slot: 0
+    casino: 0
+    slots: 0
+    winline: 0
+    aduty: 0
+
+  keyall:
+    enabled: true
+    interval-minutes: 45
+
+    # Platzhalter: %player%, %online_count%, %interval_minutes%, %next_keyall_seconds%, %next_keyall_formatted%
+    # TAB Placeholder (über PlaceholderAPI): %nexossmp_next_keyall_formatted% und %nexossmp_next_keyall_seconds%
+    commands:
+      - "crate key give %player% common_key 1"
+
+    title:
+      enabled: true
+      title: "&6&lKEYALL"
+      subtitle: "&eDu hast gerade einen Key erhalten!"
+      fade-in: 10
+      stay: 50
+      fade-out: 20
+
+    broadcast-message:
+      enabled: true
+      lines:
+        - "&8&m----------------------------------------"
+        - "&6&lKEYALL &7wurde ausgeführt!"
+        - "&7Nächster Keyall in: &a%next_keyall_formatted%"
+        - "&8&m----------------------------------------"
+
+  auto-restart:
+    enabled: true
+    # Serverzeit HH:mm
+    time: "01:00"
+    # Standard: stop (externer Watchdog kann danach neu starten)
+    command: "stop"
+
+
+  casino:
+    enabled: true
+    # GELD oder KRISTALLE
+    default-currency: "GELD"
+    min-bet: 100
+    base-bet: 100
+    max-bet-money: 20000
+    max-bet-kristals: 10000
+    machine-block-material: "BARREL"
+    machine-block-name: "&6&lWinLine Block"
+
+    winline:
+      items:
+        netherite:
+          name: "&8&lNetherite"
+          multiplier: 10.0
+        diamond:
+          name: "&b&lDiamant"
+          multiplier: 5.0
+        emerald:
+          name: "&a&lSmaragd"
+          multiplier: 2.0
+        gold:
+          name: "&6&lGold"
+          multiplier: 1.5
+
+  dupe-detector:
+    enabled: true
+
+  xray-detector:
+    enabled: true
+    ore-rate:
+      threshold: 150
+      window-seconds: 600
+      notify-cooldown-seconds: 120
+    fake-ores:
+      enabled: true
+      spawn-chance: 0.15
+      vein-size:
+        min: 2
+        max: 4
+      distance:
+        min: 10
+        max: 16
+      max-active-veins: 6
+      max-nearby-veins: 1
+      ban-after-mined: 5
+      revert-seconds: 300
+
+  vulcan:
+    enabled: true
+    reason-contains: "[Vulcan] Unfair Advantage"
+    max-kicks: 3
+    tempban-duration: "30d"
+    tempban-command: "tempban %player% %duration% Vulcan (AutoBan nach %max_kicks% Kicks)"
+    broadcast-message: "&8[&cVulcan&8] &c%player% wurde nach &e%max_kicks% &cKicks für &e%duration% &cgebannt."
