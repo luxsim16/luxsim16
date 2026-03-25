@@ -1,0 +1,17 @@
+name: LuxShop
+version: 1.0.1
+main: de.luxsim.luxshop.Luxshop
+api-version: '1.21'
+authors: [luxs_im]
+softdepend: [Vault, Essentials, EssentialsX, PlayerPoints]
+commands:
+  shop:
+    description: Open category shop GUI.
+    usage: /shop [reload]
+  sell:
+    description: Open sell GUI.
+    usage: /sell
+permissions:
+  shop.admin:
+    description: Allows reloading shop configuration.
+    default: op
