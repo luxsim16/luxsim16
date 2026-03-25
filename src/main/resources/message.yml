@@ -1,0 +1,22 @@
+prefix: "&6&lLuxShop &8» &r"
+
+messages:
+  only-players: "&cNur Spieler können das Shop-GUI öffnen."
+  no-permission: "&cDu hast keine Rechte für diesen Befehl."
+  shop-reloaded: "&aShop neu geladen."
+  unknown-subcommand: "&cUnbekannter Subcommand. Nutze /shop oder /shop reload."
+
+  missing-main-gui: "&cshop-gui.main fehlt in der config.yml"
+  missing-category-gui: "&cKategorie-GUI fehlt für &e%category%&c."
+  missing-amount-gui: "&cshop-gui.amount fehlt in der config.yml"
+
+  amount-range: "&cMenge muss zwischen %min% und %max% liegen."
+  item-not-sold: "&cDieses Item wird in diesem Shop nicht verkauft."
+  not-enough-money: "&cDu brauchst &e%required%&c, aber du hast nur &e%balance%&c."
+  inventory-full: "&cDein Inventar hat keinen Platz."
+  payment-failed: "&cZahlung fehlgeschlagen: %error%"
+  nothing-configured: "&cFür dieses Item ist weder reward-item noch purchase-command konfiguriert."
+
+  purchase-success: "&aGekauft: &e%amount%x %item% &afür &e%price%&a."
+  sell-success: "&aDu hast alles für &e%price% &averkauft."
+  sell-nothing: "&cNix wurde verkauft, GUI leer."

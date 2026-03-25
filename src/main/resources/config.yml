@@ -1,0 +1,278 @@
+currency:
+  mode: VAULT
+  playerpoints:
+    currency-name: "Kristalle"
+
+shop-gui:
+  main:
+    title: "&8&lLuxShop"
+    rows: 3
+    fill-item:
+      material: GRAY_STAINED_GLASS_PANE
+      name: " "
+      lore: []
+    money-item:
+      enabled: true
+      slot: 19
+      material: SUNFLOWER
+      name: "&6&lDein Kontostand"
+      lore:
+        - "&7Aktuell: &a%money%"
+    close-item:
+      enabled: true
+      slot: 27
+      material: BARRIER
+      name: "&cSchließen"
+      lore:
+        - "&7Klicke zum Schließen"
+
+  category:
+    title: "&8%category_name%"
+    rows: 3
+    fill-item:
+      material: GRAY_STAINED_GLASS_PANE
+      name: " "
+      lore: []
+    money-item:
+      enabled: true
+      slot: 19
+      material: SUNFLOWER
+      name: "&6&lDein Kontostand"
+      lore:
+        - "&7Aktuell: &a%money%"
+    back-item:
+      enabled: true
+      slot: 27
+      material: RED_STAINED_GLASS_PANE
+      name: "&cZurück"
+      lore:
+        - "&7Zurück zum Hauptmenü"
+
+  amount:
+    title: "&8Menge: %item%"
+    rows: 3
+    buy-item:
+      name: "&eKaufe %amount%x %item%"
+    fill-item:
+      material: GRAY_STAINED_GLASS_PANE
+      name: " "
+      lore: []
+    money-item:
+      enabled: true
+      slot: 19
+      material: SUNFLOWER
+      name: "&6&lDein Kontostand"
+      lore:
+        - "&7Aktuell: &a%money%"
+    back-item:
+      enabled: true
+      slot: 27
+      material: RED_STAINED_GLASS_PANE
+      name: "&cZurück"
+      lore:
+        - "&7Zurück zur Kategorie"
+    amount-options: [1, 8, 16, 32, 64]
+    option-slots:
+      "1": 10
+      "8": 11
+      "16": 12
+      "32": 16
+      "64": 17
+
+
+sell-gui:
+  title: "&8&lVerkaufen"
+  show-price-lore: true
+  price-lore-format: "&7Sellpreis: &a%price%"
+  price-lore:
+    single: "&7Einzelpreis: &a%single%"
+    total: "&7Gesamtwert: &a%total%"
+  money-item:
+    name: "&6&lDein Kontostand"
+    lore:
+      - "&7Aktuell: &a%money%"
+  sell-button:
+    name: "&aAlles verkaufen"
+    lore:
+      - "&7Verkauft alle Items im Sell-Menü"
+      - "&eKlicken zum Verkaufen"
+
+sounds:
+  category-open:
+    name: UI_BUTTON_CLICK
+    volume: 1.0
+    pitch: 1.1
+  purchase-success:
+    name: ENTITY_PLAYER_LEVELUP
+    volume: 0.35
+    pitch: 1.2
+
+categories:
+  blocks:
+    currency-mode: VAULT
+    name: "&6Blöcke"
+    gui-slot: 11
+    icon-material: BRICKS
+    icon-lore:
+      - "&7Baumaterialien und Blöcke"
+      - "&eKlicken zum Öffnen"
+    items:
+      STONE:
+        price: 8
+        slot: 11
+        amount: 1
+        name: "&fStein"
+        display-item: STONE
+        reward-item: STONE
+        purchase-command: ""
+        lore:
+          - "&7Preis: &a%price%"
+      OAK_LOG:
+        price: 12
+        slot: 13
+        amount: 1
+        name: "&6Eichenholz"
+        display-item: OAK_LOG
+        reward-item: OAK_LOG
+        purchase-command: ""
+      GLASS:
+        price: 14
+        slot: 15
+        amount: 1
+        name: "&fGlas"
+        display-item: GLASS
+        reward-item: GLASS
+        purchase-command: ""
+
+  ores:
+    currency-mode: PLAYERPOINTS
+    name: "&bErze"
+    gui-slot: 12
+    icon-material: IRON_INGOT
+    icon-lore:
+      - "&7Rohstoffe und Barren"
+      - "&eKlicken zum Öffnen"
+    items:
+      COAL:
+        price: 10
+        slot: 11
+        amount: 1
+        name: "&8Kohle"
+        display-item: COAL
+        reward-item: COAL
+        purchase-command: ""
+      IRON_INGOT:
+        price: 28
+        slot: 13
+        amount: 1
+        name: "&fEisenbarren"
+        display-item: IRON_INGOT
+        reward-item: IRON_INGOT
+        purchase-command: ""
+      DIAMOND:
+        price: 120
+        slot: 15
+        amount: 1
+        name: "&bDiamant"
+        display-item: DIAMOND
+        reward-item: DIAMOND
+        purchase-command: ""
+
+  food:
+    name: "&eEssen"
+    gui-slot: 13
+    icon-material: BREAD
+    icon-lore:
+      - "&7Nahrung für Abenteuer"
+      - "&eKlicken zum Öffnen"
+    items:
+      BREAD:
+        price: 6
+        slot: 11
+        amount: 1
+        name: "&eBrot"
+        display-item: BREAD
+        reward-item: BREAD
+        purchase-command: ""
+      COOKED_BEEF:
+        price: 15
+        slot: 13
+        amount: 1
+        name: "&6Steak"
+        display-item: COOKED_BEEF
+        reward-item: COOKED_BEEF
+        purchase-command: ""
+      GOLDEN_CARROT:
+        price: 20
+        slot: 15
+        amount: 1
+        name: "&6Goldene Karotte"
+        display-item: GOLDEN_CARROT
+        reward-item: GOLDEN_CARROT
+        purchase-command: ""
+
+  farming:
+    name: "&aFarm"
+    gui-slot: 14
+    icon-material: WHEAT
+    icon-lore:
+      - "&7Samen und Farm-Items"
+      - "&eKlicken zum Öffnen"
+    items:
+      WHEAT_SEEDS:
+        price: 5
+        slot: 11
+        amount: 1
+        name: "&aWeizensamen"
+        display-item: WHEAT_SEEDS
+        reward-item: WHEAT_SEEDS
+        purchase-command: ""
+      BONE_MEAL:
+        price: 9
+        slot: 13
+        amount: 1
+        name: "&fKnochenmehl"
+        display-item: BONE_MEAL
+        reward-item: BONE_MEAL
+        purchase-command: ""
+      CARROT:
+        price: 7
+        slot: 15
+        amount: 1
+        name: "&6Karotte"
+        display-item: CARROT
+        reward-item: CARROT
+        purchase-command: ""
+
+  redstone:
+    name: "&cRedstone"
+    gui-slot: 15
+    icon-material: REDSTONE
+    icon-lore:
+      - "&7Technik und Mechanik"
+      - "&eKlicken zum Öffnen"
+    items:
+      REDSTONE:
+        price: 9
+        slot: 11
+        amount: 1
+        name: "&cRedstone"
+        display-item: REDSTONE
+        reward-item: REDSTONE
+        purchase-command: ""
+      OBSERVER:
+        price: 40
+        slot: 13
+        amount: 1
+        name: "&7Observer"
+        display-item: OBSERVER
+        reward-item: OBSERVER
+        purchase-command: ""
+      REPEATER:
+        price: 18
+        slot: 15
+        amount: 1
+        name: "&cRepeater"
+        display-item: REPEATER
+        reward-item: REPEATER
+        purchase-command: ""
